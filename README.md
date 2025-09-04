@@ -14,6 +14,8 @@ Use python language in the chatbot with NLP Natural Language Processing is a Sof
 
 This model will gain the knowledge to the users that it can be answer to the user queries. they are commonly used for customer support, education, healthcare and more purposes.and Interprets the user input.
 
+An AI chatbot with NLP is an intelligent Software application designed to simulate human-like conversations.and generating natural language. Unlike rule-based chatbots that follow pre-programmed decision trees,AI chatbots use machine learning , natural language understanding (NLU),and natural language generation.to engage users in more flexible, dynamic and meaningful conversations. NLP is a subfield od artificial intelligence that enables machines to comprehend human language in text or voice format.
+
 Technologies used:
 
 Languages/Frameworks:Python,Java Script
